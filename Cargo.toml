@@ -1,0 +1,15 @@
+[package]
+name = "xr-motion-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+description = "Engine-independent swept-sphere XR hand locomotion, tracking guards and bounded motion"
+repository = "https://github.com/jvastola/xr-motion-core"
+readme = "README.md"
+keywords = ["xr", "vr", "locomotion", "physics", "simulation"]
+categories = ["game-development", "simulation", "mathematics"]
+include = ["Cargo.toml", "README.md", "CHANGELOG.md", "LICENSE-*", "third_party/**", "src/**", "examples/**"]
+
+[dependencies]
+glam = "0.33"
